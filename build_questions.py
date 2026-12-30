@@ -36,6 +36,9 @@ def fix_symbols(qid, s):
     s = re.sub(r"\b(\d+(?:\.\d+)?) uF\b", r"\1 μF", s)
     s = re.sub(r"(\d) us\b", r"\1 μs", s)
     s = s.replace("+/- ", "± ")
+    if qid == "3-96P2":
+        # The plain-text conversion dropped a digit: the FCC PDF (page 100) prints choice B as "AOR-W at 85 deg W".
+        s = s.replace("AOR-W at 8 deg W", "AOR-W at 85 deg W")
     if qid == "1-23D6":
         s = s.replace("1/4 watt", "¼ watt")
     return s

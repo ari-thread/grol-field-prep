@@ -12322,7 +12322,7 @@
   "question": "Which of the following describes the INMARSAT Satellite system?",
   "choices": [
    "AOR at 35 deg W, POR-E at 165 deg W, POR-W at 155 deg E and IOR at 56.5 deg E.",
-   "AOR-E at 25 deg W, AOR-W at 8 deg W, POR at 175 deg W and IOR at 56.5 deg E.",
+   "AOR-E at 25 deg W, AOR-W at 85 deg W, POR at 175 deg W and IOR at 56.5 deg E.",
    "AOR-E at 15.5 deg W, AOR-W at 54 deg W, POR at 178 deg E and IOR at 64.5 deg E.",
    "AOR at 40 deg W, POR at 178 deg W, IOR-E at 109 deg E and IOR-W at 46 deg E."
   ],
