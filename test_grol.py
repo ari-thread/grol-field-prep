@@ -85,6 +85,7 @@ for slug in PAGES + ["unlock", "404"]:
     s = f.read_text()
     p = P(); p.feed(s)
     s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->", "", s, flags=re.S)  # the analytics snippet posts to 608fieldprep.com
+    s = s.replace("license.608fieldprep.com", "");  # license service host
     check(p.h1 == 1, f"{f.name} has {p.h1} h1")
     check("{{ORIGIN}}" not in s, f"{f.name} placeholder")
     for bad in ["Part 107", "608", "609", "drone", "civics", "stripe.com/fZu", "core.js"]:

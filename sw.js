@@ -1,5 +1,5 @@
 /* Network-first caching keeps deployed content fresh and allows offline study. */
-const CACHE = "grol-field-prep-v1";
+const CACHE = "grol-field-prep-v2";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./config.js", "./subelements.js", "./questions.js",
   "./license.js", "./unlock.html", "./unlock.js", "./app.js", "./formulas.js", "./favicon.svg", "./manifest.webmanifest",

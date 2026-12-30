@@ -111,7 +111,7 @@
       '<li>Weak-area review by subelement</li>' +
       '<li>Progress history of finished sessions</li>' +
       '<li>A printable sheet of your missed questions</li></ul>' +
-      '<p class="small">One payment, no subscription. Pro is saved in the browser you use. <a href="./unlock.html">Restore a purchase</a>.</p>' +
+      '<p class="small">One payment, no subscription. Pro is saved in the browser you use. <a href="./unlock.html#restore">Restore a purchase</a>.</p>' +
       '<button class="btn primary" data-action="unlock">See Pro details</button></div>' +
       '</div></section>';
   }
@@ -411,7 +411,7 @@
     const checkout = L.safeUrl(CFG.stripe.checkoutUrl);
     const body = document.getElementById("unlock-body");
     if (isPro()) {
-      body.innerHTML = '<p class="kicker">GROL FIELD PREP PRO ACTIVE</p><h2 id="unlock-title">GROL Field Prep Pro is unlocked</h2><p>Your access is saved in this browser.</p><div class="actions"><button class="btn primary" data-action="close-unlock">Continue studying</button><a class="btn" href="./unlock.html">Show purchase code</a></div>';
+      body.innerHTML = '<p class="kicker">GROL FIELD PREP PRO ACTIVE</p><h2 id="unlock-title">GROL Field Prep Pro is unlocked</h2><p>Your access is saved in this browser.</p><div class="actions"><button class="btn primary" data-action="close-unlock">Continue studying</button><a class="btn" href="./unlock.html#restore">Restore purchase on this device</a></div>';
     } else {
       body.innerHTML = '<p class="kicker">GROL FIELD PREP PRO · ONE-TIME PURCHASE</p><h2 id="unlock-title">Unlock the full GROL and MROP practice tools</h2>' +
         (message ? '<p>' + esc(message) + '</p>' : "") +
@@ -420,7 +420,7 @@
         '<ul><li>Unlimited full-length practice exams (Element 1: 24 questions, Element 3: 100 questions)</li><li>Missed-question review with spaced repetition</li><li>Weak-area review by subelement</li><li>Progress history</li><li>Printable sheet of missed questions</li></ul>' +
         '<p class="small">The FCC publishes the official question pools free. Pro pays for these practice tools.</p>' +
         (checkout ? '<a class="btn primary wide" href="' + esc(checkout) + '">Buy GROL Field Prep Pro for $' + CFG.price + ' →</a>' : '<div class="notice">Checkout is not available yet.</div>') +
-        '<p class="fine"><a href="./unlock.html">Already purchased? Restore GROL Field Prep Pro</a></p>';
+        '<a class="btn wide restore-link" href="./unlock.html#restore">Already purchased? Restore purchase on this device</a>';
     }
     if (!dialog.open) dialog.showModal();
   }
@@ -518,4 +518,21 @@
   window.addEventListener("popstate", route);
   window.addEventListener("hashchange", route);
   route();
+
+  // Recheck purchased licenses at most once a day when online. Keep offline access
+  // if the network is unavailable; remove access only if the server rejects it.
+  L.watch({
+    cfg: CFG,
+    get: () => state.license,
+    set: lic => {
+      const wasPro = isPro();
+      state.license = lic;
+      if (!lic && state.session && state.session.items.some(i => !BY[i.id] || !BY[i.id].free)) state.session = null;
+      save();
+      if (wasPro !== isPro()) {
+        if (!isPro() && view === 'session' && !state.session) go('home');
+        else render();
+      }
+    }
+  });
 })();
