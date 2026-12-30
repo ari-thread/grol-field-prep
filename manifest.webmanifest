@@ -1,0 +1,10 @@
+{
+  "name": "GROL Field Prep: FCC Element 1 and Element 3",
+  "short_name": "GROL Prep",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f8",
+  "theme_color": "#0f2a3d",
+  "icons": [{ "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

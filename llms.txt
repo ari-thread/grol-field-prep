@@ -1,0 +1,18 @@
+# GROL Field Prep
+
+> GROL Field Prep is an independent study site for the FCC commercial radio operator written exams: Element 1 (Marine Radio Operator Permit, and part of the GROL) and Element 3 (General Radiotelephone Operator License). It uses the official FCC question pools approved June 25, 2009.
+
+Element 1 has 24 questions, 18 correct to pass. Element 3 has 100 questions, 75 correct to pass. The official exams are taken through an FCC-approved Commercial Operator License Examination Manager (COLEM). This site is not affiliated with or endorsed by the FCC or any COLEM.
+
+## Study app
+
+- [GROL Field Prep app](https://grol-field-prep.pages.dev/): Free diagnostic and free practice questions from every key topic, plus the formula calculator. GROL Field Prep Pro ($15 one-time) unlocks all 144 Element 1 and all 600 Element 3 questions in the app, full-length practice exams, missed-question review with spaced repetition, weak-area review, progress history, and a printable sheet of missed questions. The FCC publishes the official pools free.
+
+## Free study pages
+
+- [FCC GROL practice test](https://grol-field-prep.pages.dev/fcc-grol-practice-test): Exam format and official sample questions with answers.
+- [Element 1 study guide](https://grol-field-prep.pages.dev/fcc-element-1-mrop-study-guide): Pool outline and notes where 2009 rules questions differ from current rules.
+- [Element 3 study guide](https://grol-field-prep.pages.dev/fcc-element-3-study-guide): Subelement outline and formulas.
+- [MROP vs GROL](https://grol-field-prep.pages.dev/mrop-vs-grol): Which license the FCC describes for which work.
+- [Electronics formula calculator](https://grol-field-prep.pages.dev/grol-electronics-formulas): Reactance, resonance, decibels, SWR, Ohm's law and power.
+- [Sources](https://grol-field-prep.pages.dev/sources): FCC and eCFR sources.

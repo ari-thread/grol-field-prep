@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/
+deploy/
+# Raw source downloads and saved pages stay local; parsed data is committed.
+questions_src/

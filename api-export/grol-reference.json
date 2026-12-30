@@ -1,0 +1,194 @@
+{
+ "site": "GROL Field Prep",
+ "source": {
+  "element1": {
+   "url": "https://www.fcc.gov/file/11789/download",
+   "retrieved": "2026-12-30"
+  },
+  "element3": {
+   "url": "https://www.fcc.gov/file/11790/download",
+   "retrieved": "2026-12-30"
+  },
+  "poolApproval": "FCC public notice DA 09-1417, 25 June 2009",
+  "provenance": "Question text, choices and keys are the FCC's official pools. fcc.gov blocks direct downloads from the build machine, so the complete pool text was taken from the Debian fccexam 1.0.7-1 package transcription of the FCC files and checked by script against text extracted from the FCC files (all of Element 1; Element 3 through key topic 68) and against the mschon Anki decks for the answer keys. Symbols spelled out in the transcription (pi, micro, +/-, 1/4) were restored where the FCC text shows them.",
+  "license": "U.S. federal government work, public domain."
+ },
+ "exams": {
+  "MROP": {
+   "elements": [
+    1
+   ],
+   "questions": 24,
+   "pass": 18
+  },
+  "GROL": {
+   "elements": [
+    1,
+    3
+   ],
+   "element1": {
+    "questions": 24,
+    "pass": 18
+   },
+   "element3": {
+    "questions": 100,
+    "pass": 75
+   }
+  }
+ },
+ "pools": {
+  "1": {
+   "questions": 144,
+   "keyTopics": 24
+  },
+  "3": {
+   "questions": 600,
+   "keyTopics": 100
+  }
+ },
+ "subelements": {
+  "e1-A": {
+   "element": 1,
+   "name": "Rules & Regulations",
+   "examQuestions": 6
+  },
+  "e1-B": {
+   "element": 1,
+   "name": "Communications Procedures",
+   "examQuestions": 6
+  },
+  "e1-C": {
+   "element": 1,
+   "name": "Equipment Operations",
+   "examQuestions": 6
+  },
+  "e1-D": {
+   "element": 1,
+   "name": "Other Equipment",
+   "examQuestions": 6
+  },
+  "e3-A": {
+   "element": 3,
+   "name": "Principles",
+   "examQuestions": 8
+  },
+  "e3-B": {
+   "element": 3,
+   "name": "Electrical Math",
+   "examQuestions": 10
+  },
+  "e3-C": {
+   "element": 3,
+   "name": "Components",
+   "examQuestions": 10
+  },
+  "e3-D": {
+   "element": 3,
+   "name": "Circuits",
+   "examQuestions": 4
+  },
+  "e3-E": {
+   "element": 3,
+   "name": "Digital Logic",
+   "examQuestions": 8
+  },
+  "e3-F": {
+   "element": 3,
+   "name": "Receivers",
+   "examQuestions": 10
+  },
+  "e3-G": {
+   "element": 3,
+   "name": "Transmitters",
+   "examQuestions": 6
+  },
+  "e3-H": {
+   "element": 3,
+   "name": "Modulation",
+   "examQuestions": 3
+  },
+  "e3-I": {
+   "element": 3,
+   "name": "Power Sources",
+   "examQuestions": 3
+  },
+  "e3-J": {
+   "element": 3,
+   "name": "Antennas",
+   "examQuestions": 5
+  },
+  "e3-K": {
+   "element": 3,
+   "name": "Aircraft",
+   "examQuestions": 6
+  },
+  "e3-L": {
+   "element": 3,
+   "name": "Installation, Maintenance & Repair",
+   "examQuestions": 8
+  },
+  "e3-M": {
+   "element": 3,
+   "name": "Communications Technology",
+   "examQuestions": 3
+  },
+  "e3-N": {
+   "element": 3,
+   "name": "Marine",
+   "examQuestions": 5
+  },
+  "e3-O": {
+   "element": 3,
+   "name": "RADAR",
+   "examQuestions": 5
+  },
+  "e3-P": {
+   "element": 3,
+   "name": "Satellite",
+   "examQuestions": 4
+  },
+  "e3-Q": {
+   "element": 3,
+   "name": "SAFETY",
+   "examQuestions": 2
+  }
+ },
+ "examDraw": "Each subelement lists as many exam questions as key topics, so a practice exam draws one question per key topic.",
+ "rulesChecked": {
+  "ecfrAsOf": "2026-12-28",
+  "parts": [
+   "47 CFR Part 13",
+   "47 CFR Part 80 (subchapter D)"
+  ]
+ },
+ "formulas": [
+  {
+   "id": "xl",
+   "formula": "XL = 2*pi*f*L"
+  },
+  {
+   "id": "xc",
+   "formula": "XC = 1/(2*pi*f*C)"
+  },
+  {
+   "id": "resonance",
+   "formula": "f = 1/(2*pi*sqrt(L*C))"
+  },
+  {
+   "id": "db-power",
+   "formula": "dB = 10*log10(P2/P1)"
+  },
+  {
+   "id": "db-voltage",
+   "formula": "dB = 20*log10(V2/V1), same impedance"
+  },
+  {
+   "id": "swr",
+   "formula": "SWR = (1+|G|)/(1-|G|), |G| = |(ZL-Z0)/(ZL+Z0)| or sqrt(Pref/Pfwd)"
+  },
+  {
+   "id": "ohm",
+   "formula": "E = I*R; P = E*I = I^2*R = E^2/R"
+  }
+ ]
+}
